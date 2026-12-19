@@ -1,0 +1,17 @@
+name = "blog-hexo"
+compatibility_date = "2026-12-19"
+workers_dev = false
+
+# Hexo 构建产物目录（npm run build 输出到 public/）
+[assets]
+directory = "./public"
+
+# 可观测性：采样率 1%
+[observability]
+enabled = true
+head_sampling_rate = 0.01
+
+# 自定义域名（yangrucheng.top zone 在同一个 Cloudflare 账号下）
+[[routes]]
+pattern = "blog.yangrucheng.top"
+custom_domain = true
